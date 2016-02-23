@@ -1,5 +1,5 @@
 Welcome to the AAVG wiki!
 
-Lista delle Classi:
+Classes:
 
-* [Magic](https://github.com/logosfabula/AAVG/wiki/Magic-(class)): contiene il metodo Main().
+* [Magic](https://github.com/logosfabula/AAVG/wiki/Magic-(class)): contains Main method.
