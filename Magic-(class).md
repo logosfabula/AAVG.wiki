@@ -1,1 +1,3 @@
-# Magic (class)
+## Responsibilities
+
+## Collaborators
